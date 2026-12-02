@@ -1,5 +1,11 @@
 # Puka Puka Stage Detector
 
+> **Sudah digabung!** Detector ini sekarang jadi satu web dengan PukaEngine
+> (main + solve + detector) di
+> **https://CapekNjor.github.io/puka-puka-engine-web/** — panel 🔍 Stage
+> Detector ada di mode ✏️ Susun Papan, di sebelah editor. Web ini tetap
+> jalan sebagai versi standalone, tapi versi gabungan yang jadi utama.
+
 Deteksi stage Challenge Puka Puka Fight (hololive Dreams) dari susunan papan.
 Buka `index.html` — jalan 100% offline, tanpa upload, tanpa OCR, tanpa server.
 
