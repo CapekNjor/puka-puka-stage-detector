@@ -1,0 +1,1564 @@
+{
+  "board_size": "4 columns x 3 rows",
+  "game": "Puka Puka Fight (hololive Dreams)",
+  "mode": "CHALLENGE",
+  "note": "Rows top to bottom, columns left to right (1-4). You move right, Rival moves left. Hand = pieces beside the board, available to drop. Turtle in hand is always Turtle (Green). Stages 18-20 are 4 rows x 4 cols, others 3 rows x 4 cols.",
+  "stages": [
+    {
+      "board": [
+        [
+          "You-Leader",
+          "You-Dolphin",
+          "You-Turtle",
+          null
+        ],
+        [
+          "You-Whale",
+          "You-Turtle",
+          null,
+          "Rival-Leader"
+        ],
+        [
+          "You-Dolphin",
+          null,
+          null,
+          "Rival-Whale"
+        ]
+      ],
+      "fingerprint": "YL-YD-YT-_|YW-YT-_-RL|YD-_-_-RW",
+      "rival_hand": [],
+      "stage": 1,
+      "you_hand": []
+    },
+    {
+      "board": [
+        [
+          null,
+          "You-Whale",
+          "You-Dolphin",
+          null
+        ],
+        [
+          "You-Leader",
+          null,
+          null,
+          null
+        ],
+        [
+          "You-Dolphin",
+          "You-Whale",
+          null,
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "_-YW-YD-_|YL-_-_-_|YD-YW-_-RL",
+      "rival_hand": [
+        "Turtle",
+        "Turtle"
+      ],
+      "stage": 2,
+      "you_hand": []
+    },
+    {
+      "board": [
+        [
+          "You-Dolphin",
+          "You-Whale",
+          "You-Whale",
+          null
+        ],
+        [
+          "You-Dolphin",
+          null,
+          null,
+          "Rival-Turtle"
+        ],
+        [
+          null,
+          "You-Leader",
+          "Rival-Turtle",
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "YD-YW-YW-_|YD-_-_-RT|_-YL-RT-RL",
+      "rival_hand": [],
+      "stage": 3,
+      "you_hand": []
+    },
+    {
+      "board": [
+        [
+          "Rival-Whale",
+          "Rival-Turtle",
+          "Rival-Leader",
+          null
+        ],
+        [
+          "Rival-Turtle",
+          null,
+          "Rival-Whale",
+          null
+        ],
+        [
+          null,
+          null,
+          "You-Leader",
+          "You-Dolphin"
+        ]
+      ],
+      "fingerprint": "RW-RT-RL-_|RT-_-RW-_|_-_-YL-YD",
+      "rival_hand": [],
+      "stage": 4,
+      "you_hand": [
+        "Dolphin"
+      ]
+    },
+    {
+      "board": [
+        [
+          null,
+          "You-Leader",
+          "You-Dolphin",
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "You-Whale",
+          "You-Whale",
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "_-YL-YD-_|_-_-_-_|_-YW-YW-RL",
+      "rival_hand": [
+        "Dolphin"
+      ],
+      "stage": 5,
+      "you_hand": [
+        "Turtle",
+        "Turtle"
+      ]
+    },
+    {
+      "board": [
+        [
+          "You-Turtle",
+          "You-Leader",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "Rival-Dolphin",
+          "Rival-Leader"
+        ],
+        [
+          "You-Dolphin",
+          "You-Whale",
+          null,
+          null
+        ]
+      ],
+      "fingerprint": "YT-YL-_-_|_-_-RD-RL|YD-YW-_-_",
+      "rival_hand": [
+        "Whale"
+      ],
+      "stage": 6,
+      "you_hand": [
+        "Turtle"
+      ]
+    },
+    {
+      "board": [
+        [
+          null,
+          "Rival-Turtle",
+          null,
+          "You-Whale"
+        ],
+        [
+          "You-Dolphin",
+          null,
+          "Rival-Turtle",
+          null
+        ],
+        [
+          "You-Leader",
+          "Rival-Whale",
+          null,
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "_-RT-_-YW|YD-_-RT-_|YL-RW-_-RL",
+      "rival_hand": [],
+      "stage": 7,
+      "you_hand": [
+        "Dolphin"
+      ]
+    },
+    {
+      "board": [
+        [
+          null,
+          "Rival-Dolphin",
+          null,
+          null
+        ],
+        [
+          "You-Leader",
+          "Rival-Turtle",
+          "You-Whale",
+          null
+        ],
+        [
+          null,
+          null,
+          "Rival-Leader",
+          "Rival-Turtle"
+        ]
+      ],
+      "fingerprint": "_-RD-_-_|YL-RT-YW-_|_-_-RL-RT",
+      "rival_hand": [],
+      "stage": 8,
+      "you_hand": [
+        "Whale",
+        "Dolphin"
+      ]
+    },
+    {
+      "board": [
+        [
+          null,
+          "Rival-Leader",
+          null,
+          "You-Whale"
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "You-Leader",
+          null,
+          null,
+          "You-Dolphin"
+        ]
+      ],
+      "fingerprint": "_-RL-_-YW|_-_-_-_|YL-_-_-YD",
+      "rival_hand": [
+        "Turtle",
+        "Turtle"
+      ],
+      "stage": 9,
+      "you_hand": [
+        "Whale",
+        "Dolphin"
+      ]
+    },
+    {
+      "board": [
+        [
+          null,
+          null,
+          "You-Turtle",
+          "Rival-Whale"
+        ],
+        [
+          null,
+          "You-Leader",
+          null,
+          "Rival-Leader"
+        ],
+        [
+          null,
+          "You-Dolphin",
+          "You-Turtle",
+          "Rival-Whale"
+        ]
+      ],
+      "fingerprint": "_-_-YT-RW|_-YL-_-RL|_-YD-YT-RW",
+      "rival_hand": [],
+      "stage": 10,
+      "you_hand": [
+        "Dolphin"
+      ]
+    },
+    {
+      "board": [
+        [
+          null,
+          "Rival-Turtle",
+          "You-Turtle",
+          null
+        ],
+        [
+          "You-Leader",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "Rival-Leader",
+          null
+        ]
+      ],
+      "fingerprint": "_-RT-YT-_|YL-_-_-_|_-_-RL-_",
+      "rival_hand": [
+        "Whale"
+      ],
+      "stage": 11,
+      "you_hand": [
+        "Whale",
+        "Dolphin",
+        "Dolphin"
+      ]
+    },
+    {
+      "stage": 12,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Whale",
+          "Rival-Dolphin",
+          "You-Dolphin",
+          null
+        ],
+        [
+          null,
+          "Rival-Turtle",
+          "You-Whale",
+          null
+        ],
+        [
+          "You-Leader",
+          null,
+          "Rival-Leader",
+          "Rival-Turtle"
+        ]
+      ],
+      "fingerprint": "YW-RD-YD-_|_-RT-YW-_|YL-_-RL-RT",
+      "you_hand": [],
+      "rival_hand": []
+    },
+    {
+      "stage": 13,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Turtle",
+          "Rival-Whale",
+          "Rival-Leader",
+          null
+        ],
+        [
+          "You-Leader",
+          null,
+          null,
+          "Rival-Dolphin"
+        ],
+        [
+          "You-Whale",
+          null,
+          null,
+          "Rival-Dolphin"
+        ]
+      ],
+      "fingerprint": "YT-RW-RL-_|YL-_-_-RD|YW-_-_-RD",
+      "you_hand": [
+        "Turtle"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 14,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Whale",
+          "You-Leader",
+          null,
+          null
+        ],
+        [
+          "You-Dolphin",
+          null,
+          "Rival-Turtle",
+          "Rival-Whale"
+        ],
+        [
+          "Rival-Dolphin",
+          null,
+          "Rival-Turtle",
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "YW-YL-_-_|YD-_-RT-RW|RD-_-RT-RL",
+      "you_hand": [],
+      "rival_hand": []
+    },
+    {
+      "stage": 15,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          null,
+          "Rival-Dolphin",
+          null
+        ],
+        [
+          "You-Whale",
+          null,
+          "Rival-Leader",
+          "Rival-Turtle"
+        ],
+        [
+          "You-Leader",
+          "Rival-Turtle",
+          null,
+          null
+        ]
+      ],
+      "fingerprint": "_-_-RD-_|YW-_-RL-RT|YL-RT-_-_",
+      "you_hand": [
+        "Whale",
+        "Dolphin"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 16,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "Rival-Dolphin",
+          null,
+          "Rival-Leader"
+        ],
+        [
+          null,
+          null,
+          "You-Dolphin",
+          null
+        ],
+        [
+          "You-Whale",
+          "You-Leader",
+          "You-Turtle",
+          "Rival-Turtle"
+        ]
+      ],
+      "fingerprint": "_-RD-_-RL|_-_-YD-_|YW-YL-YT-RT",
+      "you_hand": [],
+      "rival_hand": [
+        "Whale"
+      ]
+    },
+    {
+      "stage": 17,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "You-Leader",
+          null,
+          "Rival-Turtle",
+          "Rival-Turtle"
+        ],
+        [
+          null,
+          "Rival-Dolphin",
+          "Rival-Leader",
+          "Rival-Whale"
+        ]
+      ],
+      "fingerprint": "_-_-_-_|YL-_-RT-RT|_-RD-RL-RW",
+      "you_hand": [
+        "Whale",
+        "Dolphin"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 18,
+      "rows": 4,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "Rival-Turtle",
+          null,
+          "You-Whale"
+        ],
+        [
+          null,
+          "Rival-Whale",
+          null,
+          "Rival-Leader"
+        ],
+        [
+          null,
+          "You-Leader",
+          "Rival-Dolphin",
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "You-Dolphin"
+        ]
+      ],
+      "fingerprint": "_-RT-_-YW|_-RW-_-RL|_-YL-RD-_|_-_-_-YD",
+      "you_hand": [
+        "Turtle"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 19,
+      "rows": 4,
+      "cols": 4,
+      "board": [
+        [
+          "You-Leader",
+          "You-Turtle",
+          null,
+          "Rival-Leader"
+        ],
+        [
+          null,
+          "Rival-Dolphin",
+          "Rival-Whale",
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Rival-Whale",
+          null,
+          "You-Turtle",
+          "Rival-Dolphin"
+        ]
+      ],
+      "fingerprint": "YL-YT-_-RL|_-RD-RW-_|_-_-_-_|RW-_-YT-RD",
+      "you_hand": [],
+      "rival_hand": []
+    },
+    {
+      "stage": 20,
+      "rows": 4,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "You-Dolphin",
+          null,
+          null
+        ],
+        [
+          null,
+          "You-Whale",
+          null,
+          "Rival-Leader"
+        ],
+        [
+          "You-Leader",
+          "Rival-Turtle",
+          "Rival-Whale",
+          null
+        ],
+        [
+          null,
+          "You-Turtle",
+          "You-Dolphin",
+          null
+        ]
+      ],
+      "fingerprint": "_-YD-_-_|_-YW-_-RL|YL-RT-RW-_|_-YT-YD-_",
+      "you_hand": [],
+      "rival_hand": []
+    },
+    {
+      "stage": 21,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "Rival-Turtle",
+          null,
+          null
+        ],
+        [
+          "You-Dolphin",
+          "You-Leader",
+          "Rival-Whale",
+          null
+        ],
+        [
+          "Rival-Turtle",
+          "Rival-Dolphin",
+          null,
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "_-RT-_-_|YD-YL-RW-_|RT-RD-_-RL",
+      "you_hand": [
+        "Whale"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 22,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "You-Whale",
+          "Rival-Leader",
+          null
+        ],
+        [
+          null,
+          "You-Turtle",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "You-Leader",
+          "You-Whale"
+        ]
+      ],
+      "fingerprint": "_-YW-RL-_|_-YT-_-_|_-_-YL-YW",
+      "you_hand": [
+        "Turtle"
+      ],
+      "rival_hand": [
+        "Dolphin",
+        "Dolphin"
+      ]
+    },
+    {
+      "stage": 23,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "Rival-Whale",
+          "You-Whale",
+          null
+        ],
+        [
+          "Rival-Dolphin",
+          "You-Dolphin",
+          null,
+          "Rival-Turtle"
+        ],
+        [
+          "You-Leader",
+          null,
+          "Rival-Leader",
+          null
+        ]
+      ],
+      "fingerprint": "_-RW-YW-_|RD-YD-_-RT|YL-_-RL-_",
+      "you_hand": [
+        "Turtle"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 24,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Dolphin",
+          "You-Whale",
+          null,
+          "Rival-Leader"
+        ],
+        [
+          null,
+          null,
+          "Rival-Turtle",
+          null
+        ],
+        [
+          null,
+          "You-Leader",
+          null,
+          "Rival-Dolphin"
+        ]
+      ],
+      "fingerprint": "YD-YW-_-RL|_-_-RT-_|_-YL-_-RD",
+      "you_hand": [
+        "Turtle"
+      ],
+      "rival_hand": [
+        "Whale"
+      ]
+    },
+    {
+      "stage": 25,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "Rival-Dolphin",
+          null,
+          null,
+          "Rival-Leader"
+        ],
+        [
+          "Rival-Dolphin",
+          "You-Turtle",
+          null,
+          null
+        ],
+        [
+          null,
+          "You-Leader",
+          null,
+          "Rival-Turtle"
+        ]
+      ],
+      "fingerprint": "RD-_-_-RL|RD-YT-_-_|_-YL-_-RT",
+      "you_hand": [
+        "Whale",
+        "Whale"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 26,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "Rival-Dolphin",
+          "Rival-Whale",
+          "Rival-Turtle",
+          null
+        ],
+        [
+          "You-Dolphin",
+          null,
+          null,
+          null
+        ],
+        [
+          "You-Leader",
+          null,
+          "Rival-Leader",
+          null
+        ]
+      ],
+      "fingerprint": "RD-RW-RT-_|YD-_-_-_|YL-_-RL-_",
+      "you_hand": [
+        "Whale",
+        "Turtle"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 27,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Dolphin",
+          null,
+          "Rival-Leader",
+          null
+        ],
+        [
+          "You-Leader",
+          "Rival-Turtle",
+          null,
+          "You-Dolphin"
+        ],
+        [
+          "You-Whale",
+          "You-Whale",
+          "Rival-Turtle",
+          null
+        ]
+      ],
+      "fingerprint": "YD-_-RL-_|YL-RT-_-YD|YW-YW-RT-_",
+      "you_hand": [],
+      "rival_hand": []
+    },
+    {
+      "stage": 28,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "You-Leader",
+          "Rival-Dolphin",
+          "Rival-Leader",
+          null
+        ],
+        [
+          "You-Whale",
+          "You-Turtle",
+          "Rival-Turtle",
+          null
+        ]
+      ],
+      "fingerprint": "_-_-_-_|YL-RD-RL-_|YW-YT-RT-_",
+      "you_hand": [
+        "Dolphin"
+      ],
+      "rival_hand": [
+        "Whale"
+      ]
+    },
+    {
+      "stage": 29,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Dolphin",
+          null,
+          "Rival-Leader",
+          "You-Whale"
+        ],
+        [
+          null,
+          "Rival-Turtle",
+          "Rival-Whale",
+          null
+        ],
+        [
+          "You-Leader",
+          null,
+          null,
+          "You-Dolphin"
+        ]
+      ],
+      "fingerprint": "YD-_-RL-YW|_-RT-RW-_|YL-_-_-YD",
+      "you_hand": [
+        "Turtle"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 30,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          null,
+          "Rival-Whale",
+          null
+        ],
+        [
+          "You-Leader",
+          null,
+          "Rival-Leader",
+          null
+        ],
+        [
+          "Rival-Dolphin",
+          "You-Dolphin",
+          "Rival-Turtle",
+          "Rival-Turtle"
+        ]
+      ],
+      "fingerprint": "_-_-RW-_|YL-_-RL-_|RD-YD-RT-RT",
+      "you_hand": [
+        "Whale"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 31,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Dolphin",
+          null,
+          null,
+          "Rival-Leader"
+        ],
+        [
+          null,
+          "You-Whale",
+          "Rival-Dolphin",
+          "Rival-Whale"
+        ],
+        [
+          null,
+          "You-Leader",
+          "You-Turtle",
+          "Rival-Turtle"
+        ]
+      ],
+      "fingerprint": "YD-_-_-RL|_-YW-RD-RW|_-YL-YT-RT",
+      "you_hand": [],
+      "rival_hand": []
+    },
+    {
+      "stage": 32,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "Rival-Whale",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "Rival-Leader"
+        ],
+        [
+          "You-Leader",
+          null,
+          "Rival-Turtle",
+          "Rival-Dolphin"
+        ]
+      ],
+      "fingerprint": "RW-_-_-_|_-_-_-RL|YL-_-RT-RD",
+      "you_hand": [
+        "Whale",
+        "Dolphin",
+        "Turtle"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 33,
+      "rows": 4,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "You-Whale",
+          null,
+          "You-Turtle",
+          "You-Whale"
+        ],
+        [
+          "You-Leader",
+          "Rival-Turtle",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "_-_-_-_|YW-_-YT-YW|YL-RT-_-_|_-_-_-RL",
+      "you_hand": [],
+      "rival_hand": [
+        "Dolphin",
+        "Dolphin"
+      ]
+    },
+    {
+      "stage": 34,
+      "rows": 4,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          null,
+          "You-Turtle",
+          null
+        ],
+        [
+          "You-Leader",
+          "Rival-Whale",
+          null,
+          null
+        ],
+        [
+          null,
+          "Rival-Dolphin",
+          null,
+          "You-Dolphin"
+        ],
+        [
+          "You-Whale",
+          null,
+          "Rival-Leader",
+          "Rival-Turtle"
+        ]
+      ],
+      "fingerprint": "_-_-YT-_|YL-RW-_-_|_-RD-_-YD|YW-_-RL-RT",
+      "you_hand": [],
+      "rival_hand": []
+    },
+    {
+      "stage": 35,
+      "rows": 4,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "Rival-Whale",
+          "Rival-Leader"
+        ],
+        [
+          "You-Leader",
+          "You-Turtle",
+          "Rival-Whale",
+          "Rival-Turtle"
+        ],
+        [
+          null,
+          null,
+          "You-Dolphin",
+          null
+        ]
+      ],
+      "fingerprint": "_-_-_-_|_-_-RW-RL|YL-YT-RW-RT|_-_-YD-_",
+      "you_hand": [
+        "Dolphin"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 36,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "You-Leader",
+          "Rival-Dolphin",
+          "You-Whale"
+        ],
+        [
+          null,
+          "Rival-Whale",
+          null,
+          "Rival-Turtle"
+        ],
+        [
+          null,
+          null,
+          "Rival-Turtle",
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "_-YL-RD-YW|_-RW-_-RT|_-_-RT-RL",
+      "you_hand": [
+        "Dolphin"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 37,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Leader",
+          "You-Turtle",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "You-Turtle",
+          "Rival-Dolphin"
+        ],
+        [
+          "Rival-Whale",
+          "You-Whale",
+          "Rival-Leader",
+          null
+        ]
+      ],
+      "fingerprint": "YL-YT-_-_|_-_-YT-RD|RW-YW-RL-_",
+      "you_hand": [
+        "Dolphin"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 38,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "Rival-Whale",
+          "Rival-Turtle",
+          null
+        ],
+        [
+          "You-Turtle",
+          null,
+          null,
+          "Rival-Leader"
+        ],
+        [
+          "You-Leader",
+          "You-Whale",
+          null,
+          "Rival-Dolphin"
+        ]
+      ],
+      "fingerprint": "_-RW-RT-_|YT-_-_-RL|YL-YW-_-RD",
+      "you_hand": [
+        "Dolphin"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 39,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Whale",
+          "You-Dolphin",
+          null,
+          "Rival-Leader"
+        ],
+        [
+          null,
+          "Rival-Turtle",
+          "Rival-Dolphin",
+          null
+        ],
+        [
+          "You-Whale",
+          "You-Leader",
+          null,
+          "Rival-Turtle"
+        ]
+      ],
+      "fingerprint": "YW-YD-_-RL|_-RT-RD-_|YW-YL-_-RT",
+      "you_hand": [],
+      "rival_hand": []
+    },
+    {
+      "stage": 40,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "Rival-Whale",
+          "Rival-Leader",
+          null
+        ],
+        [
+          null,
+          "You-Turtle",
+          "Rival-Turtle",
+          null
+        ],
+        [
+          null,
+          "You-Leader",
+          "You-Dolphin",
+          null
+        ]
+      ],
+      "fingerprint": "_-RW-RL-_|_-YT-RT-_|_-YL-YD-_",
+      "you_hand": [
+        "Dolphin"
+      ],
+      "rival_hand": [
+        "Whale"
+      ]
+    },
+    {
+      "stage": 41,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          null,
+          null,
+          "Rival-Leader"
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "You-Leader",
+          "You-Whale",
+          "Rival-Dolphin",
+          "Rival-Whale"
+        ]
+      ],
+      "fingerprint": "_-_-_-RL|_-_-_-_|YL-YW-RD-RW",
+      "you_hand": [
+        "Dolphin",
+        "Turtle",
+        "Turtle"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 42,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "Rival-Turtle",
+          "Rival-Leader",
+          "Rival-Whale"
+        ],
+        [
+          "You-Leader",
+          null,
+          null,
+          "Rival-Dolphin"
+        ],
+        [
+          null,
+          null,
+          null,
+          "Rival-Dolphin"
+        ]
+      ],
+      "fingerprint": "_-RT-RL-RW|YL-_-_-RD|_-_-_-RD",
+      "you_hand": [
+        "Whale",
+        "Turtle"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 43,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Leader",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "You-Dolphin",
+          "Rival-Dolphin",
+          null
+        ],
+        [
+          "You-Whale",
+          null,
+          "Rival-Turtle",
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "YL-_-_-_|_-YD-RD-_|YW-_-RT-RL",
+      "you_hand": [
+        "Whale"
+      ],
+      "rival_hand": [
+        "Turtle"
+      ]
+    },
+    {
+      "stage": 44,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          null,
+          null,
+          "You-Dolphin"
+        ],
+        [
+          "You-Leader",
+          "You-Turtle",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          "Rival-Dolphin",
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "_-_-_-YD|YL-YT-_-_|_-_-RD-RL",
+      "you_hand": [
+        "Turtle"
+      ],
+      "rival_hand": [
+        "Whale",
+        "Whale"
+      ]
+    },
+    {
+      "stage": 45,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          "You-Dolphin",
+          "You-Whale",
+          null
+        ],
+        [
+          "You-Leader",
+          null,
+          "Rival-Leader",
+          "Rival-Turtle"
+        ],
+        [
+          "You-Dolphin",
+          null,
+          "Rival-Whale",
+          "Rival-Turtle"
+        ]
+      ],
+      "fingerprint": "_-YD-YW-_|YL-_-RL-RT|YD-_-RW-RT",
+      "you_hand": [],
+      "rival_hand": []
+    },
+    {
+      "stage": 46,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "Rival-Whale",
+          null,
+          null,
+          null
+        ],
+        [
+          "You-Leader",
+          "You-Dolphin",
+          "Rival-Turtle",
+          null
+        ],
+        [
+          null,
+          null,
+          "Rival-Leader",
+          null
+        ]
+      ],
+      "fingerprint": "RW-_-_-_|YL-YD-RT-_|_-_-RL-_",
+      "you_hand": [
+        "Whale",
+        "Turtle"
+      ],
+      "rival_hand": [
+        "Dolphin"
+      ]
+    },
+    {
+      "stage": 47,
+      "rows": 3,
+      "cols": 4,
+      "board": [
+        [
+          "You-Leader",
+          null,
+          null,
+          null
+        ],
+        [
+          "You-Dolphin",
+          "You-Turtle",
+          "Rival-Dolphin",
+          "Rival-Whale"
+        ],
+        [
+          "You-Whale",
+          null,
+          "Rival-Turtle",
+          "Rival-Leader"
+        ]
+      ],
+      "fingerprint": "YL-_-_-_|YD-YT-RD-RW|YW-_-RT-RL",
+      "you_hand": [],
+      "rival_hand": []
+    },
+    {
+      "stage": 48,
+      "rows": 4,
+      "cols": 4,
+      "board": [
+        [
+          null,
+          null,
+          "Rival-Turtle",
+          null
+        ],
+        [
+          "You-Leader",
+          "Rival-Turtle",
+          null,
+          null
+        ],
+        [
+          "You-Whale",
+          null,
+          "Rival-Leader",
+          null
+        ],
+        [
+          "Rival-Dolphin",
+          null,
+          null,
+          "Rival-Whale"
+        ]
+      ],
+      "fingerprint": "_-_-RT-_|YL-RT-_-_|YW-_-RL-_|RD-_-_-RW",
+      "you_hand": [
+        "Dolphin"
+      ],
+      "rival_hand": []
+    },
+    {
+      "stage": 49,
+      "rows": 4,
+      "cols": 4,
+      "board": [
+        [
+          "You-Leader",
+          null,
+          "Rival-Leader",
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "You-Turtle",
+          null,
+          "You-Dolphin",
+          "You-Whale"
+        ]
+      ],
+      "fingerprint": "YL-_-RL-_|_-_-_-_|_-_-_-_|YT-_-YD-YW",
+      "you_hand": [
+        "Whale"
+      ],
+      "rival_hand": [
+        "Dolphin",
+        "Turtle"
+      ]
+    },
+    {
+      "stage": 50,
+      "rows": 4,
+      "cols": 4,
+      "board": [
+        [
+          "You-Leader",
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "You-Whale",
+          null,
+          null
+        ],
+        [
+          null,
+          null,
+          null,
+          "Rival-Whale"
+        ],
+        [
+          null,
+          null,
+          "Rival-Leader",
+          "Rival-Turtle"
+        ]
+      ],
+      "fingerprint": "YL-_-_-_|_-YW-_-_|_-_-_-RW|_-_-RL-RT",
+      "you_hand": [
+        "Dolphin",
+        "Turtle"
+      ],
+      "rival_hand": [
+        "Whale"
+      ]
+    }
+  ]
+}
